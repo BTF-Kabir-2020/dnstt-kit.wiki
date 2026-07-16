@@ -1,0 +1,34 @@
+﻿# Roadmap & status
+
+**Current release:** [v0.1.1](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.1)
+
+## Shipped (v0.1.x)
+
+- [x] Cargo workspace: `dns-cli` + `scanner-core`
+- [x] Scan presets `low` / `normal` / `fast` + streaming scan
+- [x] Generate NetMod, DNSTT, SlipNet URI
+- [x] Pipeline (`pipeline run`) with soft-fail slipnet
+- [x] Offline-first slipnet vendor layout + opt-in fetch
+- [x] Interactive menu + localhost web UI (Tailwind Play CDN vendored)
+- [x] Archive / backup / clean + SQLite run history
+- [x] Cross-platform CI + Release binaries (Windows / Linux / macOS + Android `.so`)
+- [x] FFI shared library (`scanner_core`) + Python notes
+
+## Near-term ideas (good PR targets)
+
+- [ ] More beginner-friendly Guide tab content / screenshots
+- [ ] Extra smoke coverage for generate + pipeline edge cases
+- [ ] Clearer doctor messages when `config/` or `testdata/` is missing
+- [ ] Optional Termux / aarch64 usage notes in wiki
+- [ ] Homepage / About polish (topics already set via SEO script)
+
+## Intentionally not doing (for now)
+
+- Mandatory GitHub download of slipnet at runtime
+- Merging into other monorepos
+- Rewriting slipnet itself in Rust
+- One “universal” binary for all platforms
+
+Design principles stay: **offline-first**, **optional network**, **soft failure**, **low-RAM presets**.
+
+See also: [CONTRIBUTING](Contributing) · [Docs index](Docs-Index)

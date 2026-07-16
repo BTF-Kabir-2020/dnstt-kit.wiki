@@ -1,0 +1,41 @@
+﻿# CLI cheat sheet
+
+> From the `dnstt-kit` folder: `.\dns-cli.cmd ...` or Release `.\dnstt-kit-windows-x64.exe ...`  
+> **No args** → starter guide + interactive menu.
+
+```text
+dns-cli [--work-dir DIR] [COMMAND]
+```
+
+## First steps
+
+```text
+dns-cli                 # guide + menu
+dns-cli init
+dns-cli doctor
+dns-cli menu
+dns-cli serve           # http://127.0.0.1:8787
+dns-cli info
+```
+
+## Scan / generate / pipeline
+
+```text
+dns-cli scan <ips.txt> --preset low|normal|fast [--limit N]
+dns-cli resolvers exclude --input resolvers.json --exclude bad.txt
+dns-cli generate all|netmod|dnstt|slipnet-uri --profile NAME ...
+dns-cli pipeline run ... [--auto-archive] [--auto-backup]
+dns-cli profiles list|show
+dns-cli status
+```
+
+## Slipnet / archive / backup / clean
+
+```text
+dns-cli slipnet which|fetch|probe
+dns-cli archive pack|restore|list
+dns-cli backup create|list|restore|prune|watch
+dns-cli clean [--runs-keep N] [--dry-run]
+```
+
+Full reference: [docs/CLI.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CLI.md) · Flags: [docs/OPTIONS.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/OPTIONS.md) · Env: [docs/ENV.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/ENV.md)
