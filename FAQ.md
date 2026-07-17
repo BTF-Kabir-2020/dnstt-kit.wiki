@@ -19,9 +19,14 @@ Sample profile pointing at `*.example.com`. Edit `config/profiles.json` (or copy
 
 No. Scan + generate work without it. Slipnet is optional e2e; fetch is opt-in. See [docs/SLIPNET.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/SLIPNET.md).
 
-## Low RAM machine?
+## Low RAM / multi-million IP list?
 
-Use `--preset low` (≈ 512 MB / 1 core).
+Use `--preset low` (or `--stream`). The scanner reads the file line-by-line, keeps only a bounded number of tasks in flight, and writes results to disk as they arrive — peak RAM stays roughly O(workers), not O(file size). Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md).
+
+```text
+dns-cli scan huge.txt --preset low --quiet
+dns-cli scan huge.txt --preset low --limit 50000 --quiet
+```
 
 ## Docker?
 

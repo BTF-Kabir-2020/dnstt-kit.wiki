@@ -1,11 +1,12 @@
 ﻿# Roadmap & status
 
-**Current release:** [v0.1.1](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.1)
+**Current release:** [v0.1.1](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.1) · **main:** streaming scale work toward v0.1.2
 
 ## Shipped (v0.1.x)
 
 - [x] Cargo workspace: `dns-cli` + `scanner-core`
 - [x] Scan presets `low` / `normal` / `fast` + streaming scan
+- [x] **True low-RAM scale scan:** line-by-line input, bounded `JoinSet`, stream results to disk (`--preset low`)
 - [x] Generate NetMod, DNSTT, SlipNet URI
 - [x] Pipeline (`pipeline run`) with soft-fail slipnet
 - [x] Offline-first slipnet vendor layout + opt-in fetch
@@ -21,6 +22,7 @@
 - [ ] Clearer doctor messages when `config/` or `testdata/` is missing
 - [ ] Optional Termux / aarch64 usage notes in wiki
 - [ ] Homepage / About polish (topics already set via SEO script)
+- [ ] Optional streaming FFI API (not full JSON in one blob)
 
 ## Intentionally not doing (for now)
 
