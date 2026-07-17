@@ -19,7 +19,7 @@ Canonical long-form docs live in the repository under `docs/`. This wiki is the 
 | [docs/BUILD.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/BUILD.md) | Build notes |
 | [docs/CROSS_PLATFORM.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CROSS_PLATFORM.md) | Platforms |
 | [docs/BACKUP.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/BACKUP.md) | Backup helpers |
-| [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md) | Low-memory notes |
+| [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md) | Large lists / low RAM (stream-to-disk) |
 | [docs/TESTING.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/TESTING.md) | Tests |
 | [LICENSE](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/LICENSE) | Non-commercial license |
 

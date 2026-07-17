@@ -1,12 +1,12 @@
 ﻿# Roadmap & status
 
-**Current release:** [v0.1.1](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.1) · **main:** streaming scale work toward v0.1.2
+**Tagged Release:** [v0.1.1](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.1) · **`main` crate version:** v0.1.2 (streaming scale scan landed; next tag when you cut a Release)
 
 ## Shipped (v0.1.x)
 
 - [x] Cargo workspace: `dns-cli` + `scanner-core`
-- [x] Scan presets `low` / `normal` / `fast` + streaming scan
-- [x] **True low-RAM scale scan:** line-by-line input, bounded `JoinSet`, stream results to disk (`--preset low`)
+- [x] Scan presets `low` / `normal` / `fast`
+- [x] Low-RAM scale scan: line-by-line input, bounded in-flight tasks, stream results to disk (`--preset low` / `--stream`)
 - [x] Generate NetMod, DNSTT, SlipNet URI
 - [x] Pipeline (`pipeline run`) with soft-fail slipnet
 - [x] Offline-first slipnet vendor layout + opt-in fetch
@@ -30,7 +30,8 @@
 - Merging into other monorepos
 - Rewriting slipnet itself in Rust
 - One “universal” binary for all platforms
+- Claiming multi‑million scans are “fast” on a single core (RAM can stay flat; wall-clock is still network-bound)
 
-Design principles stay: **offline-first**, **optional network**, **soft failure**, **low-RAM presets**.
+Design principles stay: **offline-first**, **optional network**, **soft failure**, **low-RAM stream presets**.
 
 See also: [CONTRIBUTING](Contributing) · [Docs index](Docs-Index)

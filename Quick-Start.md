@@ -27,6 +27,8 @@ cargo build -p dns-cli --release
 .\dns-cli.cmd generate all --profile demo --resolvers testdata\resolvers_sample.json --limit 10 --no-dmvpn
 ```
 
+For huge IP lists on a small VPS, keep `--preset low --quiet` (streams to disk). See [FAQ](FAQ) · [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md).
+
 Default sample profile is `demo` (`*.example.com` — edit `config/profiles.json`).
 
 Full walkthrough: [docs/TUTORIAL.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/TUTORIAL.md) · Docker: [docs/DOCKER.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/DOCKER.md)

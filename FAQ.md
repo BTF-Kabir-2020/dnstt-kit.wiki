@@ -21,12 +21,22 @@ No. Scan + generate work without it. Slipnet is optional e2e; fetch is opt-in. S
 
 ## Low RAM / multi-million IP list?
 
-Use `--preset low` (or `--stream`). The scanner reads the file line-by-line, keeps only a bounded number of tasks in flight, and writes results to disk as they arrive — peak RAM stays roughly O(workers), not O(file size). Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md).
+Use `--preset low` (or `--stream`):
+
+- Reads the file **line-by-line** (does not load the whole list into RAM)
+- Keeps only a **bounded** number of tasks in flight
+- Writes each result to disk as it arrives
+
+Peak RAM is roughly **O(workers + unique working IPs)**, not O(file size). That does **not** make a 10M scan “instant” on one core — it is still network-bound and needs free disk for `dns_all_results.txt`.
 
 ```text
 dns-cli scan huge.txt --preset low --quiet
 dns-cli scan huge.txt --preset low --limit 50000 --quiet
 ```
+
+Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md).
+
+Avoid `--preset normal` (no stream) and FFI `scanner_run_from_file` on huge lists — those still collect results in memory.
 
 ## Docker?
 
@@ -34,7 +44,7 @@ See [docs/DOCKER.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/
 
 ## Can I embed the scanner?
 
-Yes — `scanner_core` shared library (Windows DLL / Linux `.so` / macOS `.dylib` / Android `.so`). See [docs/FFI_PYTHON.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/FFI_PYTHON.md).
+Yes — `scanner_core` shared library (Windows DLL / Linux `.so` / macOS `.dylib` / Android `.so`). Best for **small** inputs; huge lists should use the CLI stream path. See [docs/FFI_PYTHON.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/FFI_PYTHON.md).
 
 ## Commercial use?
 

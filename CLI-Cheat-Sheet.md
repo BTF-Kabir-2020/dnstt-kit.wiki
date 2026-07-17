@@ -21,13 +21,19 @@ dns-cli info
 ## Scan / generate / pipeline
 
 ```text
-dns-cli scan <ips.txt> --preset low|normal|fast [--limit N]
+# Huge lists / ~512MB VPS: use low (streams to disk)
+dns-cli scan <ips.txt> --preset low --quiet
+dns-cli scan <ips.txt> --preset low --limit 50000 --quiet
+dns-cli scan <ips.txt> --preset low|normal|fast [--stream] [-j N] [--limit N]
+
 dns-cli resolvers exclude --input resolvers.json --exclude bad.txt
 dns-cli generate all|netmod|dnstt|slipnet-uri --profile NAME ...
-dns-cli pipeline run ... [--auto-archive] [--auto-backup]
+dns-cli pipeline run ... --preset low [--auto-archive] [--auto-backup]
 dns-cli profiles list|show
 dns-cli status
 ```
+
+Large lists / RAM: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)
 
 ## Slipnet / archive / backup / clean
 
