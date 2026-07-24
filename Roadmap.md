@@ -1,19 +1,20 @@
 ﻿# Roadmap & status
 
-**Tagged Release:** [v0.1.1](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.1) · **`main` crate version:** v0.1.2 (streaming scale scan landed; next tag when you cut a Release)
+**Tagged Release:** [v0.1.3](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.3) · **`main` crate version:** v0.1.3
 
 ## Shipped (v0.1.x)
 
 - [x] Cargo workspace: `dns-cli` + `scanner-core`
 - [x] Scan presets `low` / `normal` / `fast`
 - [x] Low-RAM scale scan: line-by-line input, bounded in-flight tasks, stream results to disk (`--preset low` / `--stream`)
-- [x] Generate NetMod, DNSTT, SlipNet URI
+- [x] Generate **NetMod** (`dns://`), **DMVPN** (`sn://dnstt?` → `configs/dmvpn/` + `DMVPN/`), **SlipNet** URI
 - [x] Pipeline (`pipeline run`) with soft-fail slipnet
 - [x] Offline-first slipnet vendor layout + opt-in fetch
 - [x] Interactive menu + localhost web UI (Tailwind Play CDN vendored)
 - [x] Archive / backup / clean + SQLite run history
 - [x] Cross-platform CI + Release binaries (Windows / Linux / macOS + Android `.so`)
 - [x] FFI shared library (`scanner_core`) + Python notes
+- [x] Decode / verify for `dns://`, `slipnet://`, `sn://dnstt?`
 
 ## Near-term ideas (good PR targets)
 
@@ -21,7 +22,6 @@
 - [ ] Extra smoke coverage for generate + pipeline edge cases
 - [ ] Clearer doctor messages when `config/` or `testdata/` is missing
 - [ ] Optional Termux / aarch64 usage notes in wiki
-- [ ] Homepage / About polish (topics already set via SEO script)
 - [ ] Optional streaming FFI API (not full JSON in one blob)
 
 ## Intentionally not doing (for now)
