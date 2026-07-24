@@ -1,16 +1,17 @@
 ﻿# Roadmap & status
 
-**Tagged Release:** [v0.1.3](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.3) · **`main` crate version:** v0.1.3
+**Tagged Release:** [v0.1.4](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.4) · **`main` crate version:** v0.1.4
 
 ## Shipped (v0.1.x)
 
 - [x] Cargo workspace: `dns-cli` + `scanner-core`
 - [x] Scan presets `low` / `normal` / `fast`
 - [x] Low-RAM scale scan: line-by-line input, bounded in-flight tasks, stream results to disk (`--preset low` / `--stream`)
-- [x] Generate **NetMod** (`dns://`), **DMVPN** (`sn://dnstt?` → `configs/dmvpn/` + `DMVPN/`), **SlipNet** URI
+- [x] Generate **NetMod** (`dns://`), **DMVPN** (`sn://dnstt?`), **SlipNet** URI
+- [x] Shared **batch tag** + index on display names (`Remark-K7HM-01`) so same-day runs do not collide
 - [x] Pipeline (`pipeline run`) with soft-fail slipnet
 - [x] Offline-first slipnet vendor layout + opt-in fetch
-- [x] Interactive menu + localhost web UI (Tailwind Play CDN vendored)
+- [x] Interactive menu + localhost web UI
 - [x] Archive / backup / clean + SQLite run history
 - [x] Cross-platform CI + Release binaries (Windows / Linux / macOS + Android `.so`)
 - [x] FFI shared library (`scanner_core`) + Python notes
@@ -31,6 +32,7 @@
 - Rewriting slipnet itself in Rust
 - One “universal” binary for all platforms
 - Claiming multi‑million scans are “fast” on a single core (RAM can stay flat; wall-clock is still network-bound)
+- Advertising unsupported third-party client formats until a concrete exporter exists
 
 Design principles stay: **offline-first**, **optional network**, **soft failure**, **low-RAM stream presets**.
 

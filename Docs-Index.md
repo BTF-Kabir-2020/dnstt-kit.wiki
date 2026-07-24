@@ -1,4 +1,4 @@
-﻿# Docs index (main repo)
+# Docs index (main repo)
 
 Canonical long-form docs live in the repository under `docs/`. This wiki is the map + quick answers.
 
@@ -9,9 +9,9 @@ Canonical long-form docs live in the repository under `docs/`. This wiki is the 
 | [SECURITY](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/SECURITY.md) | Security policy |
 | [docs/TUTORIAL.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/TUTORIAL.md) | Windows walkthrough |
 | [docs/CLI.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CLI.md) | Commands |
-| [docs/WORKFLOW.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/WORKFLOW.md) | scan → e2e → configs |
+| [docs/WORKFLOW.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/WORKFLOW.md) | scan ? e2e ? configs |
 | [docs/SCAN.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/SCAN.md) | UDP success rule |
-| [docs/CLIENTS.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CLIENTS.md) | NetMod / DMVPN / SlipNet / … |
+| [docs/CLIENTS.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CLIENTS.md) | NetMod / DMVPN / SlipNet / � |
 | [docs/OPTIONS.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/OPTIONS.md) | Flags |
 | [docs/WEB.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/WEB.md) | Web panel |
 | [docs/SECURITY_WEB.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/SECURITY_WEB.md) | Web security details |
@@ -26,4 +26,4 @@ Canonical long-form docs live in the repository under `docs/`. This wiki is the 
 | [docs/TESTING.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/TESTING.md) | Tests |
 | [LICENSE](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/LICENSE) | Non-commercial license |
 
-Wiki shortcuts: [Quick-Start](Quick-Start) · [CLI-Cheat-Sheet](CLI-Cheat-Sheet) · [FAQ](FAQ)
+Wiki shortcuts: [Quick-Start](Quick-Start) � [CLI-Cheat-Sheet](CLI-Cheat-Sheet) � [FAQ](FAQ)

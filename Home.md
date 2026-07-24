@@ -1,8 +1,8 @@
-ï»¿# dnstt-kit wiki
+# dnstt-kit wiki
 
 DNSTT toolkit in Rust: scan DNS resolvers, generate **NetMod** (`dns://`), **DMVPN** (`sn://dnstt?`), and **SlipNet** configs, optional offline slipnet, localhost web UI, backup helpers, Docker.
 
-**Repo:** [BTF-Kabir-2020/dnstt-kit](https://github.com/BTF-Kabir-2020/dnstt-kit) Â· **Releases:** [v0.1.3](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.3) Â· crate **v0.1.3**
+**Repo:** [BTF-Kabir-2020/dnstt-kit](https://github.com/BTF-Kabir-2020/dnstt-kit) · **Releases:** [v0.1.4](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.4) · crate **v0.1.4**
 
 ---
 
@@ -26,18 +26,18 @@ DNSTT toolkit in Rust: scan DNS resolvers, generate **NetMod** (`dns://`), **DMV
 IP list -> scan (scanner-core) -> resolvers.json
        -> [optional] slipnet e2e
        -> generate NetMod (dns://) / DMVPN (sn://dnstt?) / SlipNet
-       -> runs/<id>/configs/{netmod,dmvpn,slipnet}/ + DMVPN/<ts>_â€¦/
+       -> runs/<id>/configs/{netmod,dmvpn,slipnet}/ + DMVPN/<ts>_…/
 ```
 
-- Presets: `low` / `normal` / `fast` â€” **`low` streams to disk** (line-by-line; RAM â‰ˆ O(workers); good for huge lists on small VPS). Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)
+- Presets: `low` / `normal` / `fast` — **`low` streams to disk** (line-by-line; RAM ˜ O(workers); good for huge lists on small VPS). Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)
 - Offline-first slipnet under `vendor/slipnet/` (fetch is opt-in)
-- Shared library FFI for Python / JNI / Android (small lists; not for multiâ€‘million JSON dumps)
+- Shared library FFI for Python / JNI / Android (small lists; not for multi-million JSON dumps)
 - CI for Windows / Linux / macOS (+ aarch64)
 
 ---
 
 ## License & disclaimer
 
-Non-commercial â€” see [LICENSE](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/LICENSE). AS IS for personal / educational / research use. No warranty.
+Non-commercial — see [LICENSE](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/LICENSE). AS IS for personal / educational / research use. No warranty.
 
 Maintainer: [BTF Kabir](https://github.com/BTF-Kabir-2020)
