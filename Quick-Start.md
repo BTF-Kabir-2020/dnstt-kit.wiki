@@ -24,8 +24,10 @@ cargo build -p dns-cli --release
 ```powershell
 .\dns-cli.cmd doctor
 .\dns-cli.cmd scan testdata\dns_sample.txt --preset low --limit 3 --quiet
-.\dns-cli.cmd generate all --profile demo --resolvers testdata\resolvers_sample.json --limit 10 --no-dmvpn
+.\dns-cli.cmd generate all --profile demo --resolvers testdata\resolvers_sample.json --limit 10
 ```
+
+Generate also writes a **DMVPN** import bundle under `DMVPN/` by default (alongside NetMod / NekoBox / SlipNet).
 
 For huge IP lists on a small VPS, keep `--preset low --quiet` (streams to disk). See [FAQ](FAQ) · [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md).
 

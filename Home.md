@@ -1,8 +1,8 @@
 ﻿# dnstt-kit wiki
 
-DNSTT toolkit in Rust: scan DNS resolvers, generate NetMod / NekoBox / SlipNet configs, optional offline slipnet, localhost web UI, backup helpers, Docker.
+DNSTT toolkit in Rust: scan DNS resolvers, generate NetMod / NekoBox / SlipNet / DMVPN configs, optional offline slipnet, localhost web UI, backup helpers, Docker.
 
-**Repo:** [BTF-Kabir-2020/dnstt-kit](https://github.com/BTF-Kabir-2020/dnstt-kit) · **Releases:** [download binaries](https://github.com/BTF-Kabir-2020/dnstt-kit/releases) · **Docs on `main`:** crate **v0.1.2** (tagged Release may lag)
+**Repo:** [BTF-Kabir-2020/dnstt-kit](https://github.com/BTF-Kabir-2020/dnstt-kit) · **Releases:** [v0.1.2](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.2)
 
 ---
 
@@ -25,7 +25,7 @@ DNSTT toolkit in Rust: scan DNS resolvers, generate NetMod / NekoBox / SlipNet c
 ```text
 IP list -> scan (scanner-core) -> resolvers.json
        -> [optional] slipnet e2e
-       -> generate NetMod / DNSTT / SlipNet URI
+       -> generate NetMod / DNSTT / SlipNet URI + DMVPN bundle
        -> runs/<id>/ + archive / backup
 ```
 
