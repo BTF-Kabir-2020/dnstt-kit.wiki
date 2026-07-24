@@ -27,7 +27,7 @@ cargo build -p dns-cli --release
 .\dns-cli.cmd generate all --profile demo --resolvers testdata\resolvers_sample.json --limit 10
 ```
 
-Generate also writes a **DMVPN** import bundle under `DMVPN/` by default (alongside NetMod / NekoBox / SlipNet).
+Generate writes **DMVPN** links (`sn://dnstt?`) under `configs/dmvpn/` and (by default) a dated root `DMVPN/` bundle — alongside NetMod (`dns://`) and SlipNet.
 
 For huge IP lists on a small VPS, keep `--preset low --quiet` (streams to disk). See [FAQ](FAQ) · [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md).
 

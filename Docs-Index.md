@@ -11,7 +11,7 @@ Canonical long-form docs live in the repository under `docs/`. This wiki is the 
 | [docs/CLI.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CLI.md) | Commands |
 | [docs/WORKFLOW.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/WORKFLOW.md) | scan → e2e → configs |
 | [docs/SCAN.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/SCAN.md) | UDP success rule |
-| [docs/CLIENTS.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CLIENTS.md) | NetMod / SlipNet / DMVPN / … |
+| [docs/CLIENTS.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/CLIENTS.md) | NetMod / DMVPN / SlipNet / … |
 | [docs/OPTIONS.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/OPTIONS.md) | Flags |
 | [docs/WEB.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/WEB.md) | Web panel |
 | [docs/SECURITY_WEB.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/SECURITY_WEB.md) | Web security details |

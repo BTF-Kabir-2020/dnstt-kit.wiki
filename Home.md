@@ -1,8 +1,8 @@
 ﻿# dnstt-kit wiki
 
-DNSTT toolkit in Rust: scan DNS resolvers, generate NetMod / NekoBox / SlipNet / DMVPN configs, optional offline slipnet, localhost web UI, backup helpers, Docker.
+DNSTT toolkit in Rust: scan DNS resolvers, generate **NetMod** (`dns://`), **DMVPN** (`sn://dnstt?`), and **SlipNet** configs, optional offline slipnet, localhost web UI, backup helpers, Docker.
 
-**Repo:** [BTF-Kabir-2020/dnstt-kit](https://github.com/BTF-Kabir-2020/dnstt-kit) · **Releases:** [v0.1.2](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.2)
+**Repo:** [BTF-Kabir-2020/dnstt-kit](https://github.com/BTF-Kabir-2020/dnstt-kit) · **Releases:** [download binaries](https://github.com/BTF-Kabir-2020/dnstt-kit/releases) · crate **v0.1.3**
 
 ---
 
@@ -25,8 +25,8 @@ DNSTT toolkit in Rust: scan DNS resolvers, generate NetMod / NekoBox / SlipNet /
 ```text
 IP list -> scan (scanner-core) -> resolvers.json
        -> [optional] slipnet e2e
-       -> generate NetMod / DNSTT / SlipNet URI + DMVPN bundle
-       -> runs/<id>/ + archive / backup
+       -> generate NetMod (dns://) / DMVPN (sn://dnstt?) / SlipNet
+       -> runs/<id>/configs/{netmod,dmvpn,slipnet}/ + DMVPN/<ts>_…/
 ```
 
 - Presets: `low` / `normal` / `fast` — **`low` streams to disk** (line-by-line; RAM ≈ O(workers); good for huge lists on small VPS). Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)

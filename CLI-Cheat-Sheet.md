@@ -27,7 +27,7 @@ dns-cli scan <ips.txt> --preset low --limit 50000 --quiet
 dns-cli scan <ips.txt> --preset low|normal|fast [--stream] [-j N] [--limit N]
 
 dns-cli resolvers exclude --input resolvers.json --exclude bad.txt
-dns-cli generate all|netmod|dnstt|slipnet-uri --profile NAME ...
+dns-cli generate all|netmod|dmvpn|slipnet-uri --profile NAME ...
 dns-cli pipeline run ... --preset low [--auto-archive] [--auto-backup]
 dns-cli profiles list|show
 dns-cli status
