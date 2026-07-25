@@ -1,6 +1,6 @@
 ﻿# Roadmap & status
 
-**Tagged Release:** [v0.1.4](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.4) · **`main` crate version:** v0.1.4
+**Tagged Release:** [v0.1.5](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.5) · **`main` crate version:** v0.1.5
 
 ## Shipped (v0.1.x)
 

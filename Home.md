@@ -27,10 +27,10 @@ DNSTT toolkit in Rust: scan DNS resolvers, generate **NetMod** (`dns://`), **DMV
 IP list -> scan (scanner-core) -> resolvers.json
        -> [optional] slipnet e2e
        -> generate NetMod (dns://) / DMVPN (sn://dnstt?) / SlipNet
-       -> runs/<id>/configs/{netmod,dmvpn,slipnet}/ + DMVPN/<ts>_�/
+       -> runs/<id>/configs/{netmod,dmvpn,slipnet}/ + DMVPN/<timestamp>_<batch>_<remark>/
 ```
 
-- Presets: `low` / `normal` / `fast` � **`low` streams to disk** (line-by-line; RAM � O(workers); good for huge lists on small VPS). Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)
+- Presets: `low` / `normal` / `fast` — **`low` streams to disk** (line-by-line; RAM ~ O(workers); good for huge lists on small VPS). Details: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)
 - Offline-first slipnet under `vendor/slipnet/` (fetch is opt-in)
 - Shared library FFI for Python / JNI / Android (small lists; not for multi-million JSON dumps)
 - CI for Windows / Linux / macOS (+ aarch64)
@@ -39,6 +39,6 @@ IP list -> scan (scanner-core) -> resolvers.json
 
 ## License & disclaimer
 
-Non-commercial � see [LICENSE](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/LICENSE). AS IS for personal / educational / research use. No warranty.
+Non-commercial — see [LICENSE](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/LICENSE). AS IS for personal / educational / research use. No warranty.
 
 Maintainer: [BTF Kabir](https://github.com/BTF-Kabir-2020)
