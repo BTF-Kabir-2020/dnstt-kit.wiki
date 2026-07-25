@@ -33,6 +33,22 @@ dns-cli profiles list|show
 dns-cli status
 ```
 
+## Sanitize (clean IP lists)
+
+```text
+# Clean + sort + overwrite original
+dns-cli sanitize dnsir.txt --inplace
+
+# Dedup by IP only (ignore port)
+dns-cli sanitize dnsir.txt --inplace --dedup-by-ip
+
+# Exclude blacklisted IPs
+dns-cli sanitize dnsir.txt --inplace --exclude bad_ips.txt
+
+# Stats only
+dns-cli sanitize dnsir.txt --dry-run
+```
+
 Large lists / RAM: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)
 
 ## Slipnet / archive / backup / clean
