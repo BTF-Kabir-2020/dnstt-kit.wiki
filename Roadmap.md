@@ -1,6 +1,6 @@
 ﻿# Roadmap & status
 
-**Tagged Release:** [v0.1.5](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.5) · **`main` crate version:** v0.1.5
+**Tagged Release:** [v0.1.6](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.6) · **`main` crate version:** v0.1.6
 
 ## Shipped (v0.1.x)
 
@@ -16,6 +16,7 @@
 - [x] Cross-platform CI + Release binaries (Windows / Linux / macOS + Android `.so`)
 - [x] FFI shared library (`scanner_core`) + Python notes
 - [x] Decode / verify for `dns://`, `slipnet://`, `sn://dnstt?`
+- [x] Per-resolver individual config files: DMVPN (`per/*.sn`), SlipNet (`per/*.slipnet`)
 
 ## Near-term ideas (good PR targets)
 

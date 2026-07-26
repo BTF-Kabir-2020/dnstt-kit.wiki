@@ -27,7 +27,7 @@ cargo build -p dns-cli --release
 .\dns-cli.cmd generate all --profile demo --resolvers testdata\resolvers_sample.json --limit 10
 ```
 
-Generate writes **DMVPN** links (`sn://dnstt?`) under `configs/dmvpn/` and (by default) a dated root `DMVPN/<timestamp>_<batch>_<remark>/` bundle — alongside NetMod (`dns://`) and SlipNet. Each run shares a batch tag in display names (e.g. `Remark-K7HM-01`) — see docs/CLIENTS.md.
+Generate writes **DMVPN** links (`sn://dnstt?`) under `configs/dmvpn/` (+ per-resolver `per/*.sn` files) and (by default) a dated root `DMVPN/<timestamp>_<batch>_<remark>/` bundle — alongside NetMod (`dns://`) and SlipNet (`per/*.slipnet`). Each run shares a batch tag in display names (e.g. `Remark-K7HM-01`) — see docs/CLIENTS.md.
 
 For huge IP lists on a small VPS, keep `--preset low --quiet` (streams to disk). See [FAQ](FAQ) — [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md).
 
