@@ -14,6 +14,8 @@ Open: http://127.0.0.1:8787
 **Start** · **Options** · **Guide** · **Status**  
 (labels: English / Finglish for beginners)
 
+On **Options**, free CLI samples include **flat dns.txt** (`generate dns` — v0.1.7+).
+
 ## Security (defaults)
 
 - Binds to **localhost** by default
