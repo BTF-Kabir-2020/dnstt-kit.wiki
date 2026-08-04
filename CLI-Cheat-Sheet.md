@@ -26,28 +26,21 @@ dns-cli scan <ips.txt> --preset low --quiet
 dns-cli scan <ips.txt> --preset low --limit 50000 --quiet
 dns-cli scan <ips.txt> --preset low|normal|fast [--stream] [-j N] [--limit N]
 
+dns-cli sanitize <ips.txt> --inplace
 dns-cli resolvers exclude --input resolvers.json --exclude bad.txt
+
+# Flat dns.txt (same ps every line) — v0.1.7+
+dns-cli generate dns -i ips.txt --profile NAME --ps LABEL -o dns.txt
+dns-cli generate dns -i ips.txt --ns tunnel.example.com --pubkey HEX --ps LABEL --user root --pass SECRET -o dns.txt
+
 dns-cli generate all|netmod|dmvpn|slipnet-uri --profile NAME ...
 dns-cli pipeline run ... --preset low [--auto-archive] [--auto-backup]
+dns-cli decode "dns://...."
 dns-cli profiles list|show
 dns-cli status
 ```
 
-## Sanitize (clean IP lists)
-
-```text
-# Clean + sort + overwrite original
-dns-cli sanitize dnsir.txt --inplace
-
-# Dedup by IP only (ignore port)
-dns-cli sanitize dnsir.txt --inplace --dedup-by-ip
-
-# Exclude blacklisted IPs
-dns-cli sanitize dnsir.txt --inplace --exclude bad_ips.txt
-
-# Stats only
-dns-cli sanitize dnsir.txt --dry-run
-```
+Menu key **`d`** = interactive flat `generate dns`. Web panel Options → **flat dns.txt** sample.
 
 Large lists / RAM: [docs/MEMORY.md](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/docs/MEMORY.md)
 
