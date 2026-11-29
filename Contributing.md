@@ -2,7 +2,7 @@
 
 **PRs welcome.** Fork, open issues, send pull requests.
 
-Maintainer: [BTF Kabir](https://github.com/BTF-Kabir-2020) (`@BTF-Kabir-2020`)
+Maintainer: [Mohammad Pouya Ghourchiani](https://ghourchiani.ir) (BTF Kabir · `@BTF-Kabir-2020`)
 
 ## Quick path
 

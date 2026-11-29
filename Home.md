@@ -4,6 +4,8 @@ DNSTT toolkit in Rust: scan DNS resolvers, generate NetMod / DMVPN / SlipNet con
 
 **Repo:** [BTF-Kabir-2020/dnstt-kit](https://github.com/BTF-Kabir-2020/dnstt-kit) · **Latest Release:** [v0.1.7](https://github.com/BTF-Kabir-2020/dnstt-kit/releases/tag/v0.1.7) · **`main` crate:** v0.1.7
 
+**Project page:** https://ghourchiani.ir/projects/dnstt-kit · **Author:** [Mohammad Pouya Ghourchiani](https://ghourchiani.ir) (BTF Kabir)
+
 ---
 
 ## Start here
@@ -45,4 +47,4 @@ IP list -> generate dns -> dns.txt (same ps every line)
 
 Non-commercial — see [LICENSE](https://github.com/BTF-Kabir-2020/dnstt-kit/blob/main/LICENSE). AS IS for personal / educational / research use. No warranty.
 
-Maintainer: [BTF Kabir](https://github.com/BTF-Kabir-2020)
+Maintainer: [Mohammad Pouya Ghourchiani](https://ghourchiani.ir) (BTF Kabir)
